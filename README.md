@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0177-nth-highest-salary](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0177-nth-highest-salary) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Minimax
 |  |
 | ------- |
