@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0046-permutations) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0037-sudoku-solver) |
 | [0138-copy-list-with-random-pointer](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0138-copy-list-with-random-pointer) |
 | [0268-missing-number](https://github.com/Jaykumar06/Leetcode-Questions/tree/master/0268-missing-number) |
